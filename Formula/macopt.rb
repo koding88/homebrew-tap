@@ -1,9 +1,9 @@
 class Macopt < Formula
   desc "Terminal UI to check, tune and clean up a Mac"
   homepage "https://github.com/koding88/MacBook-Optimization-Script"
-  url "https://github.com/koding88/MacBook-Optimization-Script/releases/download/v2.1.0/macopt.tar.gz"
-  sha256 "e73714f1ed75cc4d91fd867c65e427ca750303acbf8945143f1e9aa1480b0d67"
-  version "2.1.0"
+  url "https://github.com/koding88/MacBook-Optimization-Script/releases/download/v2.1.1/macopt.tar.gz"
+  sha256 "20b2bb52404e0ddbaf4c1d6d6a769e7d43acee7f621c88451ecbab5161779bed"
+  version "2.1.1"
   license "MIT"
 
   depends_on :macos
